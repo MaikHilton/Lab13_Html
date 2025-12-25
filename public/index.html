@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №13: Адаптивний Блог</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <header>
+        <button id="menuButton" class="btn hidden">☰ Меню</button>
+        <h1>Мій ІТ Блог</h1>
+    </header>
+
+    <div class="container">
+        <aside id="sidebar" class="sidebar">
+            <h3>Категорії</h3>
+            <ul>
+                <li>💻 Frontend (React, Vue, TS)</li>
+                <li>⚙️ Backend (Node.js, Python, SQL)</li>
+                <li>☁️ DevOps (Docker, AWS)</li>
+                <li>🤖 AI & ML (Neural Networks)</li>
+                <li>🛡️ Security (Encryption, Auth)</li>
+            </ul>
+        </aside>
+
+        <main>
+            <div class="toolbar">
+                <button id="reload-posts" class="btn">🔄 Оновити</button>
+                <span id="status-text" class="status">Очікування...</span>
+            </div>
+            
+            <section id="blog-posts" class="posts-grid">
+                </section>
+        </main>
+    </div>
+
+    <script type="module" src="../dist/main.js"></script>
+</body>
+</html>
